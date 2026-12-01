@@ -383,12 +383,13 @@
       }
     },
     "12": {
-      "complete": false,
+      "complete": true,
       "results": {
         "Arizona": "L",
         "Atlanta": "L",
         "Baltimore": "L",
         "Buffalo": "W",
+        "Carolina": "W",
         "Chicago": "W",
         "Cincinnati": "W",
         "Cleveland": "L",
@@ -413,6 +414,7 @@
         "Pittsburgh": "W",
         "San Francisco": "W",
         "Seattle": "L",
+        "Tampa Bay": "L",
         "Tennessee": "L",
         "Washington": "W"
       }
