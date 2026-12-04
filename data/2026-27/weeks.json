@@ -418,6 +418,13 @@
         "Tennessee": "L",
         "Washington": "W"
       }
+    },
+    "13": {
+      "complete": false,
+      "results": {
+        "Kansas City": "W",
+        "L.A. Rams": "L"
+      }
     }
   }
 }
