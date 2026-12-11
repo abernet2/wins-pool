@@ -451,6 +451,13 @@
         "Tennessee": "W",
         "Washington": "L"
       }
+    },
+    "14": {
+      "complete": false,
+      "results": {
+        "Minnesota": "W",
+        "New England": "L"
+      }
     }
   }
 }
