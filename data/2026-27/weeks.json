@@ -455,8 +455,10 @@
     "14": {
       "complete": false,
       "results": {
+        "Indianapolis": "W",
         "Minnesota": "W",
-        "New England": "L"
+        "New England": "L",
+        "Philadelphia": "L"
       }
     }
   }
