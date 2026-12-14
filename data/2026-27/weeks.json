@@ -455,10 +455,34 @@
     "14": {
       "complete": false,
       "results": {
+        "Atlanta": "L",
+        "Baltimore": "L",
+        "Buffalo": "W",
+        "Carolina": "W",
+        "Chicago": "W",
+        "Cincinnati": "W",
+        "Cleveland": "W",
+        "Denver": "W",
+        "Detroit": "W",
+        "Green Bay": "L",
+        "Houston": "L",
         "Indianapolis": "W",
+        "Kansas City": "L",
+        "L.A. Chargers": "W",
+        "L.A. Rams": "L",
+        "Las Vegas": "L",
+        "Miami": "L",
         "Minnesota": "W",
+        "N.Y. Giants": "L",
+        "N.Y. Jets": "L",
         "New England": "L",
-        "Philadelphia": "L"
+        "New Orleans": "L",
+        "Philadelphia": "L",
+        "San Francisco": "W",
+        "Seattle": "W",
+        "Tampa Bay": "W",
+        "Tennessee": "L",
+        "Washington": "W"
       }
     }
   }
