@@ -453,7 +453,7 @@
       }
     },
     "14": {
-      "complete": false,
+      "complete": true,
       "results": {
         "Atlanta": "L",
         "Baltimore": "L",
@@ -467,6 +467,7 @@
         "Green Bay": "L",
         "Houston": "L",
         "Indianapolis": "W",
+        "Jacksonville": "W",
         "Kansas City": "L",
         "L.A. Chargers": "W",
         "L.A. Rams": "L",
@@ -478,6 +479,7 @@
         "New England": "L",
         "New Orleans": "L",
         "Philadelphia": "L",
+        "Pittsburgh": "L",
         "San Francisco": "W",
         "Seattle": "W",
         "Tampa Bay": "W",
