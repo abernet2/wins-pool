@@ -486,6 +486,13 @@
         "Tennessee": "L",
         "Washington": "W"
       }
+    },
+    "15": {
+      "complete": false,
+      "results": {
+        "L.A. Chargers": "L",
+        "San Francisco": "W"
+      }
     }
   }
 }
