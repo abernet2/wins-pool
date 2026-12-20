@@ -490,8 +490,12 @@
     "15": {
       "complete": false,
       "results": {
+        "Buffalo": "W",
+        "Chicago": "L",
         "L.A. Chargers": "L",
-        "San Francisco": "W"
+        "Philadelphia": "L",
+        "San Francisco": "W",
+        "Seattle": "W"
       }
     }
   }
