@@ -527,6 +527,8 @@
     "16": {
       "complete": false,
       "results": {
+        "Chicago": "W",
+        "Green Bay": "L",
         "Houston": "W",
         "Philadelphia": "L"
       }
