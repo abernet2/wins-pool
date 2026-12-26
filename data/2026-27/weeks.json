@@ -527,10 +527,14 @@
     "16": {
       "complete": false,
       "results": {
+        "Buffalo": "W",
         "Chicago": "W",
+        "Denver": "L",
         "Green Bay": "L",
         "Houston": "W",
-        "Philadelphia": "L"
+        "L.A. Rams": "L",
+        "Philadelphia": "L",
+        "Seattle": "W"
       }
     }
   }
