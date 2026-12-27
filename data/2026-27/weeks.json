@@ -535,8 +535,10 @@
         "Houston": "W",
         "Indianapolis": "L",
         "L.A. Rams": "L",
+        "Minnesota": "L",
         "Philadelphia": "L",
-        "Seattle": "W"
+        "Seattle": "W",
+        "Washington": "W"
       }
     }
   }
