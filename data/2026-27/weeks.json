@@ -539,8 +539,10 @@
         "Green Bay": "L",
         "Houston": "W",
         "Indianapolis": "L",
+        "Kansas City": "W",
         "L.A. Chargers": "W",
         "L.A. Rams": "L",
+        "Las Vegas": "W",
         "Miami": "L",
         "Minnesota": "L",
         "N.Y. Jets": "W",
@@ -548,8 +550,10 @@
         "New Orleans": "W",
         "Philadelphia": "L",
         "Pittsburgh": "L",
+        "San Francisco": "L",
         "Seattle": "W",
         "Tampa Bay": "W",
+        "Tennessee": "L",
         "Washington": "W"
       }
     }
