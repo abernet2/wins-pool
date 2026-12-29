@@ -525,7 +525,7 @@
       }
     },
     "16": {
-      "complete": false,
+      "complete": true,
       "results": {
         "Arizona": "L",
         "Atlanta": "L",
@@ -537,6 +537,7 @@
         "Cleveland": "L",
         "Dallas": "L",
         "Denver": "L",
+        "Detroit": "W",
         "Green Bay": "L",
         "Houston": "W",
         "Indianapolis": "L",
@@ -547,6 +548,7 @@
         "Las Vegas": "W",
         "Miami": "L",
         "Minnesota": "L",
+        "N.Y. Giants": "L",
         "N.Y. Jets": "W",
         "New England": "L",
         "New Orleans": "W",
