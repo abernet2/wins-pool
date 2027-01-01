@@ -560,6 +560,13 @@
         "Tennessee": "L",
         "Washington": "W"
       }
+    },
+    "17": {
+      "complete": false,
+      "results": {
+        "Baltimore": "L",
+        "Cincinnati": "W"
+      }
     }
   }
 }
